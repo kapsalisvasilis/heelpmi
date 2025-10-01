@@ -1,0 +1,42 @@
+{
+  "extensionName": {
+    "message": "HeelpMi",
+    "description": "Name of the extension"
+  },
+  "extensionDescription": {
+    "message": "Votre guide convivial pour naviguer sur des sites web complexes.",
+    "description": "Description of the extension"
+  },
+  "findNewGuides": {
+    "message": "Trouver de nouveaux guides",
+    "description": "Marketplace button title"
+  },
+  "browseMarketplace": {
+    "message": "Parcourez notre marketplace pour trouver des guides plus utiles.",
+    "description": "Marketplace button description"
+  },
+  "startATrip": {
+    "message": "Commencer un voyage",
+    "description": "Start trip button title"
+  },
+  "pasteTripLink": {
+    "message": "Collez le lien du voyage et commencez votre parcours.",
+    "description": "Start trip button description"
+  },
+  "recentTrips": {
+    "message": "Voyages récents",
+    "description": "Recent trips button title"
+  },
+  "visitRecentTrips": {
+    "message": "Visitez vos voyages et guides récents.",
+    "description": "Recent trips button description"
+  },
+  "pastePlaceholder": {
+    "message": "Collez le lien du voyage ou JSON ici...",
+    "description": "Input placeholder text"
+  },
+  "startTrip": {
+    "message": "Commencer le Voyage",
+    "description": "Start trip button text"
+  }
+}

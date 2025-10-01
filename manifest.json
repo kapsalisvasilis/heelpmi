@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
+  "version": "0.1.0",
+
+  "default_locale": "en",
+
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "downloads"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "action": {
+    "default_popup": "src/structure/landing/landing.html",
+    "default_icon": {
+      "16": "src/images/icon16.png",
+      "48": "src/images/icon48.png",
+      "128": "src/images/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "src/images/icon16.png",
+    "32": "src/images/icon32.png",
+    "48": "src/images/icon48.png",
+    "128": "src/images/icon128.png"
+  },
+
+  "background": {
+    "service_worker": "src/structure/back-end/initialize-routing.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/structure/content/content.js"],
+      "css": ["src/structure/content/content.css"]
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["src/locales/*/*.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

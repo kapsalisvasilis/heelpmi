@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title data-i18n="extensionName">HeelpMi Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<div class="settings-container">
+    <h1 data-i18n="settings">Settings</h1>
+
+    <div class="setting-group">
+        <label for="language-select" data-i18n="language">Language</label>
+        <select id="language-select" class="language-select">
+            <option value="en">English</option>
+            <option value="el">Ελληνικά (Greek)</option>
+            <option value="fr">Français (French)</option>
+            <option value="es">Español (Spanish)</option>
+            <option value="de">Deutsch (German)</option>
+        </select>
+    </div>
+
+    <div class="setting-group">
+        <button id="save-settings" class="save-btn" data-i18n="saveSettings">Save Settings</button>
+    </div>
+</div>
+
+<script src="i18n.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>

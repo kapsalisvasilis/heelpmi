@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title data-i18n="extensionName">HeelpMi Menu</title>
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="../../images/icon48.png" alt="HeelpMi Logo" class="logo">
+    <h1 data-i18n="extensionName">HeelpMi</h1>
+    <button id="settings-btn" class="settings-icon">⚙️</button>
+</header>
+
+<main class="main-menu">
+    <!-- Main Menu View -->
+    <div id="main-menu-view">
+        <a href="#" id="marketplace" class="menu-item">
+            <div class="menu-icon">🛒</div>
+            <div class="menu-text">
+                <h2 data-i18n="findNewGuides">Find new guides</h2>
+                <p data-i18n="browseMarketplace">Browse our marketplace to find more useful guides.</p>
+            </div>
+        </a>
+
+        <div id="start-trip-container">
+            <a href="#" id="find-trip-btn" class="menu-item">
+                <div class="menu-icon">🚀</div>
+                <div class="menu-text">
+                    <h2 data-i18n="startATrip">Start a trip</h2>
+                    <p data-i18n="pasteTripLink">Paste the trip-link and start your journey.</p>
+                </div>
+            </a>
+
+            <div class="link-input-container" id="link-input-container">
+                <input type="text" id="trip-link-input" class="link-input"
+                       data-i18n-attr="placeholder" data-i18n="pastePlaceholder">
+                <button id="start-trip-btn" class="start-trip-btn" data-i18n="startTrip">Start Trip</button>
+            </div>
+        </div>
+
+        <a href="#" id="recent-trips-btn" class="menu-item">
+            <div class="menu-icon">📚</div>
+            <div class="menu-text">
+                <h2 data-i18n="recentTrips">Recent trips</h2>
+                <p data-i18n="visitRecentTrips">Visit your recent trips and guides.</p>
+            </div>
+        </a>
+
+        <a href="#" id="create-trip-btn" class="menu-item">
+            <div class="menu-icon">🎬</div>
+            <div class="menu-text">
+                <h2>Create new trip</h2>
+                <p>Record a new guide for any website.</p>
+            </div>
+        </a>
+    </div>
+</main>
+
+<script src="i18n.js"></script>
+<script src="landing.js"></script>
+</body>
+</html>

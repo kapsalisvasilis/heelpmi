@@ -1,0 +1,54 @@
+{
+  "extensionName": {
+    "message": "HeelpMi",
+    "description": "Name of the extension"
+  },
+  "extensionDescription": {
+    "message": "Ο φιλικός σας οδηγός για πλοήγηση σε πολύπλοκους ιστότοπους.",
+    "description": "Description of the extension"
+  },
+  "findNewGuides": {
+    "message": "Βρείτε νέους οδηγούς",
+    "description": "Marketplace button title"
+  },
+  "browseMarketplace": {
+    "message": "Περιηγηθείτε στην αγορά μας για να βρείτε πιο χρήσιμους οδηγούς.",
+    "description": "Marketplace button description"
+  },
+  "startATrip": {
+    "message": "Ξεκινήστε ένα ταξίδι",
+    "description": "Start trip button title"
+  },
+  "pasteTripLink": {
+    "message": "Επικολλήστε τον σύνδεσμο του ταξιδιού και ξεκινήστε το ταξίδι σας.",
+    "description": "Start trip button description"
+  },
+  "recentTrips": {
+    "message": "Πρόσφατα ταξίδια",
+    "description": "Recent trips button title"
+  },
+  "visitRecentTrips": {
+    "message": "Επισκεφτείτε τα πρόσφατα ταξίδια και οδηγούς σας.",
+    "description": "Recent trips button description"
+  },
+  "pastePlaceholder": {
+    "message": "Επικολλήστε σύνδεσμο ταξιδιού ή JSON εδώ...",
+    "description": "Input placeholder text"
+  },
+  "startTrip": {
+    "message": "Έναρξη Ταξιδιού",
+    "description": "Start trip button text"
+  },
+  "settings": {
+    "message": "Ρυθμίσεις",
+    "description": "Settings title"
+  },
+  "language": {
+    "message": "Γλώσσα",
+    "description": "Language setting"
+  },
+  "saveSettings": {
+    "message": "Αποθήκευση Ρυθμίσεων",
+    "description": "Save settings button"
+  }
+}
